@@ -82,7 +82,7 @@ class Team:
         else:
             self.losses += 1
 
-    # @property lets us write team.points instead of team.points()
+    # The property decorator lets us write team.points instead of team.points()
     @property
     def played(self):
         return self.wins + self.draws + self.losses
