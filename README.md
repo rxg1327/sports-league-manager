@@ -3,7 +3,7 @@
 A command-line program for running a soccer league. You record match results, and the program keeps the standings, player goal counts and team form up to date automatically. A Pandas season report shows top scorers, home advantage, goals by position and the biggest wins.
 
 **Team:** Raina Ghosh & Cora Johnson
-**Course:** [Course name and number], [Semester Year]
+**Course:** BTE 320, 2026
 
 ## Features
 
